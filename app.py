@@ -4,7 +4,7 @@ import os
 
 app = Flask(__name__)
 
-BOT_ID = "PASTE_YOUR_BOT_ID_HERE"
+BOT_ID = "0f0ca2bd4d391e6ce4550e05ba"
 
 KEYWORDS = ["job", "shift", "need coverage", "open shift", "who can work"]
 
